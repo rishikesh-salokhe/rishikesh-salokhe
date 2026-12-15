@@ -1,6 +1,6 @@
 # Hi, I'm Rushikesh 👋
  
-I build applied AI and machine learning projects end to end: from training and evaluating models to shipping them as working web apps. Below are six projects, each in its own repository.
+I build applied AI and machine learning projects end to end as working web apps. Below are six projects, each in its own repository.
  
 [LinkedIn](https://www.linkedin.com/in/rushikesh-salokhe-b73143282) · [salokherushikesh171@gmail.com](mailto:salokherushikesh171@gmail.com)
  
